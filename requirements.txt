@@ -1,0 +1,9 @@
+opencv-python
+numpy
+scikit-learn
+python-Levenshtein
+transformers
+onnxruntime
+pillow
+torch
+accelerate
